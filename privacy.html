@@ -1,23 +1,32 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yol Masrafi - Privacy Policy</title>
+<meta name="description" content="Yol Masrafı uygulamasının gizlilik ve veri kullanımı bilgileri.">
+<title>Gizlilik — Yol Masrafı</title>
+<style>
+:root{--ink:#142a23;--muted:#607168;--green:#176b4b;--paper:#f7f7f2;--line:#e4e8df}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}.page{max-width:760px;margin:48px auto;padding:0 22px 60px}.back{color:var(--green);font-size:14px;text-decoration:none;font-weight:700}h1{font-size:42px;letter-spacing:-.05em;line-height:1.1;margin:32px 0 12px}h2{font-size:20px;letter-spacing:-.02em;margin:30px 0 8px}p,li{color:#43554c}.box{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin:20px 0}.box p:last-child{margin-bottom:0}
+</style>
 </head>
-<body style="font-family:sans-serif;max-width:700px;margin:40px auto;padding:0 16px;line-height:1.6">
-<h1>Privacy Policy</h1>
-<p>Yol Masrafi is a personal automation tool used only by its owner to upload videos to the owner's own YouTube channel.</p>
-<h2>What data is accessed</h2>
-<p>The tool requests the YouTube upload permission (youtube.upload) for the owner's Google account. It uses this permission only to upload videos that the tool itself creates. It does not read, collect or store any personal data, viewing data or content belonging to other people.</p>
-<h2>How data is stored</h2>
-<p>The authorization token is stored as an encrypted secret in the owner's private GitHub repository settings and is used only to perform the uploads.</p>
-<h2>Sharing</h2>
-<p>No user data is shared with, sold to or transferred to any third party.</p>
-<h2>Google API Services User Data Policy</h2>
-<p>Yol Masrafi's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</p>
-<h2>Contact</h2>
-<p>Contact is available through the "Yol Masrafi" YouTube channel.</p>
-<p><a href="index.html">Back to home</a></p>
-</body>
-</html>
+<body><main class="page">
+<a class="back" href="./">← Yol Masrafı'na dön</a>
+<h1>Gizlilik ve veri kullanımı</h1>
+<p>Bu sayfa, Yol Masrafı rota ve yakıt masrafı hesaplayıcısının hangi bilgileri kullandığını açıklar.</p>
+<section class="box">
+<h2>Rota araması</h2>
+<p>Hesapla düğmesine bastığınızda başlangıç ve varış için yazdığınız yer adları, konum bulma amacıyla OpenStreetMap'in Nominatim servisine gönderilir. Bulunan koordinatlar sürüş mesafesini hesaplamak için OSRM rota servisine iletilir. Harita görüntüsü OpenStreetMap harita sunucularından yüklenir. Bu hizmetler IP adresinizi ve hizmetin çalışması için gerekli istek bilgilerini görebilir; kendi gizlilik ve kullanım koşulları geçerlidir.</p>
+<p>Yer adları yalnızca rota hesaplama isteği sırasında kullanılır. Uygulamanın sahibi bu aramaları almaz veya bir sunucuda saklamaz.</p>
+</section>
+<h2>Tarayıcıda saklanan tercihler</h2>
+<p>Yakıt türü, tüketim, litre fiyatı ve yolculuk yönü tercihleriniz bu cihazın tarayıcı depolamasında tutulabilir; böylece sonraki kullanımda tekrar girmeniz gerekmez. Başlangıç ve varış konumları kaydedilmez. Tarayıcı ayarlarından bu verileri silebilirsiniz.</p>
+<h2>Hesaplama</h2>
+<p>Yol mesafesi ve süre tahminidir; trafik, yol kapanmaları, araç durumu ve seçilen güzergâh sonucu değiştirebilir. Yakıt maliyeti, girdiğiniz litre fiyatı ve tüketim değerine göre hesaplanır. Fiyatın güncelliğini kontrol etmek size aittir.</p>
+<h2>Analiz ve reklam</h2>
+<p>Bu sayfada reklam, üçüncü taraf takip çerezi veya kullanım analitiği bulunmaz.</p>
+<h2>YouTube otomasyonu ve Google API</h2>
+<p>Yol Masrafı adıyla yürütülen ayrı video otomasyonu, yalnızca sahibinin YouTube kanalına video yüklemek için Google YouTube API'sini kullanır. Bu web hesaplayıcısı Google hesabınıza bağlanmaz, YouTube verisi istemez ve Google API kullanıcı verisi toplamaz.</p>
+<p>Google API kullanan ayrı otomasyonun Google API Services User Data Policy'ye, Limited Use şartları dahil, uygun olması amaçlanır. Otomasyona ait yetkilendirme bilgileri sahibinin özel GitHub deposunda gizli olarak tutulur.</p>
+<h2>İletişim</h2>
+<p>Gizlilikle ilgili sorular için Yol Masrafı YouTube kanalı üzerinden iletişim kurulabilir.</p>
+</main></body></html>
